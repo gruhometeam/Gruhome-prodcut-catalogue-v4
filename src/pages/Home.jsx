@@ -295,7 +295,7 @@ export default function Home() {
                 हि
               </button>
               <span className="text-[11.5px] text-white/55 tabular-nums">
-                {filteredProducts.length} of {products.length}
+                {loading && !products.length ? 'Loading…' : `${filteredProducts.length} of ${products.length}`}
               </span>
             </div>
           </div>
